@@ -1,0 +1,949 @@
+{
+  "meta": {
+    "source": "Blox Fruits Values (bloxfruitsvalues.com · 954.6K thành viên) & FantasyBlox",
+    "updated": "26/12/2026",
+    "trades30d": "47,379 giao dịch hoàn tất / 30 ngày"
+  },
+  "fruits": [
+    {
+      "name": "West Dragon",
+      "rarity": "Mythical",
+      "bfv": 3060,
+      "fb": 3240,
+      "bfvPerm": 6120,
+      "fbPerm": 6480,
+      "demand": 8,
+      "trend": "Stable"
+    },
+    {
+      "name": "East Dragon",
+      "rarity": "Mythical",
+      "bfv": 2550,
+      "fb": 2730,
+      "bfvPerm": 6120,
+      "fbPerm": 6480,
+      "demand": 8,
+      "trend": "Stable"
+    },
+    {
+      "name": "Kitsune",
+      "rarity": "Mythical",
+      "bfv": 510,
+      "fb": 540,
+      "bfvPerm": 4770,
+      "fbPerm": 5100,
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Magnet",
+      "rarity": "Mythical",
+      "bfv": 340,
+      "fb": 360,
+      "bfvPerm": 4050,
+      "fbPerm": 4500,
+      "demand": 8,
+      "trend": "Stable"
+    },
+    {
+      "name": "Venom",
+      "rarity": "Mythical",
+      "bfv": 140,
+      "fb": 150,
+      "bfvPerm": 4050,
+      "fbPerm": 4500,
+      "demand": 6,
+      "trend": "Declining"
+    },
+    {
+      "name": "Control",
+      "rarity": "Mythical",
+      "bfv": 90,
+      "fb": 90,
+      "bfvPerm": 4770,
+      "fbPerm": 5100,
+      "demand": 7,
+      "trend": "Stable"
+    },
+    {
+      "name": "Tiger",
+      "rarity": "Mythical",
+      "bfv": 80,
+      "fb": 80,
+      "bfvPerm": 3240,
+      "fbPerm": 3780,
+      "demand": 7,
+      "trend": "Stable"
+    },
+    {
+      "name": "Yeti",
+      "rarity": "Mythical",
+      "bfv": 70,
+      "fb": 70,
+      "bfvPerm": 3240,
+      "fbPerm": 3780,
+      "demand": 6,
+      "trend": "Stable"
+    },
+    {
+      "name": "Gas",
+      "rarity": "Mythical",
+      "bfv": 60,
+      "fb": 60,
+      "bfvPerm": 2490,
+      "fbPerm": 2970,
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Dough",
+      "rarity": "Mythical",
+      "bfv": 30,
+      "fb": 30,
+      "bfvPerm": 2370,
+      "fbPerm": 2700,
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "T-Rex",
+      "rarity": "Mythical",
+      "bfv": 20,
+      "fb": 20,
+      "bfvPerm": 2280,
+      "fbPerm": 2580,
+      "demand": 8,
+      "trend": "Stable"
+    },
+    {
+      "name": "Lightning (Rumble)",
+      "rarity": "Legendary",
+      "bfv": 20,
+      "fb": 20,
+      "bfvPerm": 2040,
+      "fbPerm": 2280,
+      "demand": 6,
+      "trend": "Stable"
+    },
+    {
+      "name": "Spirit",
+      "rarity": "Mythical",
+      "bfv": 10,
+      "fb": 10,
+      "bfvPerm": 2550,
+      "fbPerm": 3060,
+      "demand": 7,
+      "trend": "Stable"
+    },
+    {
+      "name": "Portal",
+      "rarity": "Legendary",
+      "bfv": 10,
+      "fb": 10,
+      "bfvPerm": 1890,
+      "fbPerm": 2160,
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Buddha",
+      "rarity": "Legendary",
+      "bfv": 10,
+      "fb": 10,
+      "bfvPerm": 1470,
+      "fbPerm": 1620,
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Mammoth",
+      "rarity": "Mythical",
+      "bfv": 10,
+      "fb": 9,
+      "bfvPerm": 2280,
+      "fbPerm": 2580,
+      "demand": 5,
+      "trend": "Stable"
+    },
+    {
+      "name": "Gravity",
+      "rarity": "Mythical",
+      "bfv": 10,
+      "fb": 9,
+      "bfvPerm": 2220,
+      "fbPerm": 2520,
+      "demand": 5,
+      "trend": "Stable"
+    },
+    {
+      "name": "Pain",
+      "rarity": "Legendary",
+      "bfv": 10,
+      "fb": 9,
+      "bfvPerm": 2100,
+      "fbPerm": 2400,
+      "demand": 5,
+      "trend": "Stable"
+    },
+    {
+      "name": "Shadow",
+      "rarity": "Mythical",
+      "bfv": 6.5,
+      "fb": 5.5,
+      "bfvPerm": 2400,
+      "fbPerm": 2760,
+      "demand": 5,
+      "trend": "Stable"
+    },
+    {
+      "name": "Blizzard",
+      "rarity": "Legendary",
+      "bfv": 5,
+      "fb": 4.5,
+      "bfvPerm": 2160,
+      "fbPerm": 2460,
+      "demand": 5,
+      "trend": "Stable"
+    },
+    {
+      "name": "Phoenix",
+      "rarity": "Legendary",
+      "bfv": 2.75,
+      "fb": 2,
+      "bfvPerm": 1890,
+      "fbPerm": 2160,
+      "demand": 3,
+      "trend": "Stable"
+    },
+    {
+      "name": "Sound",
+      "rarity": "Legendary",
+      "bfv": 2.5,
+      "fb": 2,
+      "bfvPerm": 1770,
+      "fbPerm": 1920,
+      "demand": 4,
+      "trend": "Stable"
+    },
+    {
+      "name": "Creation",
+      "rarity": "Legendary",
+      "bfv": 2,
+      "fb": 1.5,
+      "bfvPerm": 1530,
+      "fbPerm": 1740,
+      "demand": 2,
+      "trend": "Stable"
+    },
+    {
+      "name": "Spider",
+      "rarity": "Legendary",
+      "bfv": 1.5,
+      "fb": 1.2,
+      "bfvPerm": 1590,
+      "fbPerm": 1800,
+      "demand": 2,
+      "trend": "Stable"
+    },
+    {
+      "name": "Love",
+      "rarity": "Legendary",
+      "bfv": 1.5,
+      "fb": 1,
+      "bfvPerm": 1470,
+      "fbPerm": 1660,
+      "demand": 3,
+      "trend": "Stable"
+    },
+    {
+      "name": "Magma",
+      "rarity": "Rare",
+      "bfv": 1.15,
+      "fb": 1,
+      "bfvPerm": 960,
+      "fbPerm": 1320,
+      "demand": 5,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Quake",
+      "rarity": "Legendary",
+      "bfv": 1,
+      "fb": 1,
+      "bfvPerm": 1200,
+      "fbPerm": 1440,
+      "demand": 2,
+      "trend": "Stable"
+    },
+    {
+      "name": "Diamond",
+      "rarity": "Uncommon",
+      "bfv": 1,
+      "fb": 0.8,
+      "bfvPerm": 660,
+      "fbPerm": 920,
+      "demand": 2,
+      "trend": "Stable"
+    },
+    {
+      "name": "Light",
+      "rarity": "Rare",
+      "bfv": 0.8,
+      "fb": 0.9,
+      "bfvPerm": 780,
+      "fbPerm": 1080,
+      "demand": 5,
+      "trend": "Stable"
+    },
+    {
+      "name": "Ghost",
+      "rarity": "Rare",
+      "bfv": 0.8,
+      "fb": 0.85,
+      "bfvPerm": 885,
+      "fbPerm": 1230,
+      "demand": 3,
+      "trend": "Stable"
+    },
+    {
+      "name": "Eagle",
+      "rarity": "Uncommon",
+      "bfv": 0.8,
+      "fb": 0.6,
+      "bfvPerm": 630,
+      "fbPerm": 840,
+      "demand": 3,
+      "trend": "Stable"
+    },
+    {
+      "name": "Rubber",
+      "rarity": "Rare",
+      "bfv": 0.7,
+      "fb": 0.78,
+      "bfvPerm": 825,
+      "fbPerm": 1140,
+      "demand": 2,
+      "trend": "Stable"
+    },
+    {
+      "name": "Ice",
+      "rarity": "Uncommon",
+      "bfv": 0.55,
+      "fb": 0.5,
+      "bfvPerm": 450,
+      "fbPerm": 600,
+      "demand": 4,
+      "trend": "Stable"
+    },
+    {
+      "name": "Sand",
+      "rarity": "Uncommon",
+      "bfv": 0.42,
+      "fb": 0.5,
+      "bfvPerm": 510,
+      "fbPerm": 690,
+      "demand": 2,
+      "trend": "Stable"
+    },
+    {
+      "name": "Dark",
+      "rarity": "Uncommon",
+      "bfv": 0.4,
+      "fb": 0.5,
+      "bfvPerm": 600,
+      "fbPerm": 780,
+      "demand": 3,
+      "trend": "Stable"
+    },
+    {
+      "name": "Flame",
+      "rarity": "Uncommon",
+      "bfv": 0.25,
+      "fb": 0.28,
+      "bfvPerm": 330,
+      "fbPerm": 450,
+      "demand": 3,
+      "trend": "Stable"
+    },
+    {
+      "name": "Spike",
+      "rarity": "Common",
+      "bfv": 0.18,
+      "fb": 0.18,
+      "bfvPerm": 120,
+      "fbPerm": 290,
+      "demand": 1,
+      "trend": "Stable"
+    },
+    {
+      "name": "Smoke",
+      "rarity": "Common",
+      "bfv": 0.1,
+      "fb": 0.1,
+      "bfvPerm": 60,
+      "fbPerm": 180,
+      "demand": 1,
+      "trend": "Declining"
+    },
+    {
+      "name": "Bomb",
+      "rarity": "Common",
+      "bfv": 0.08,
+      "fb": 0.08,
+      "bfvPerm": 50,
+      "fbPerm": 120,
+      "demand": 1,
+      "trend": "Stable"
+    },
+    {
+      "name": "Spring",
+      "rarity": "Common",
+      "bfv": 0.06,
+      "fb": 0.06,
+      "bfvPerm": 40,
+      "fbPerm": 70,
+      "demand": 1,
+      "trend": "Stable"
+    },
+    {
+      "name": "Blade",
+      "rarity": "Common",
+      "bfv": 0.05,
+      "fb": 0.03,
+      "bfvPerm": 20,
+      "fbPerm": 40,
+      "demand": 1,
+      "trend": "Stable"
+    },
+    {
+      "name": "Spin",
+      "rarity": "Common",
+      "bfv": 0.0075,
+      "fb": 0.0075,
+      "bfvPerm": 15,
+      "fbPerm": 20,
+      "demand": 1,
+      "trend": "Stable"
+    },
+    {
+      "name": "Rocket",
+      "rarity": "Common",
+      "bfv": 0.005,
+      "fb": 0.005,
+      "bfvPerm": 10,
+      "fbPerm": 10,
+      "demand": 1,
+      "trend": "Stable"
+    }
+  ],
+  "skins": [
+    {
+      "name": "Rabid Dog Blade",
+      "group": "Limited / Special",
+      "bfv": 26100,
+      "fb": 28440,
+      "odds": "Cực hiếm",
+      "trend": "Stable"
+    },
+    {
+      "name": "Frosty (Frame Break)",
+      "group": "Christmas 2026",
+      "bfv": 23280,
+      "fb": null,
+      "odds": "Voucher",
+      "trend": "Fluctuating"
+    },
+    {
+      "name": "Doghouse (Frame Break)",
+      "group": "Limited / Frame",
+      "bfv": 13250,
+      "fb": 14490,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Vibes (Frame Break)",
+      "group": "Limited / Frame",
+      "bfv": 12820,
+      "fb": 13950,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Frostbound North Dragon",
+      "group": "Christmas 2026",
+      "bfv": 11640,
+      "fb": 13410,
+      "odds": "0.5% · Pity 175",
+      "trend": "Fluctuating"
+    },
+    {
+      "name": "Galaxy Empyrean Kitsune",
+      "group": "Limited / Kitsune",
+      "bfv": 11640,
+      "fb": 12870,
+      "odds": "Limited",
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Crimson Kitsune (Empyrean)",
+      "group": "Limited / Kitsune",
+      "bfv": 9000,
+      "fb": 9930,
+      "odds": "Limited",
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Ember Dragon (West)",
+      "group": "Limited / Dragon",
+      "bfv": 8580,
+      "fb": 9480,
+      "odds": "Limited",
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Parrot Eagle",
+      "group": "Limited / Eagle",
+      "bfv": 8580,
+      "fb": null,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Meme Fruit (Meme-Meme)",
+      "group": "Limited / Special",
+      "bfv": 6790,
+      "fb": 7080,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Purple Lightning",
+      "group": "Lightning Skin",
+      "bfv": 6000,
+      "fb": 6330,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Ravenous Venom",
+      "group": "Christmas 2026",
+      "bfv": 4590,
+      "fb": 3960,
+      "odds": "1% · Pity 125",
+      "trend": "Declining"
+    },
+    {
+      "name": "Arcsteel Magnet",
+      "group": "Summer 2026",
+      "bfv": 3540,
+      "fb": 3840,
+      "odds": "1%",
+      "trend": "Stable"
+    },
+    {
+      "name": "Super Spirit Pain",
+      "group": "Pain Skin",
+      "bfv": 3400,
+      "fb": 3630,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Snow Leopard Tiger",
+      "group": "Christmas 2026",
+      "bfv": 3300,
+      "fb": 3060,
+      "odds": "1% · Pity 100",
+      "trend": "Fluctuating"
+    },
+    {
+      "name": "Runic Fiend (Yeti)",
+      "group": "Summer 2026",
+      "bfv": 2550,
+      "fb": 2700,
+      "odds": "1%",
+      "trend": "Rising"
+    },
+    {
+      "name": "Divine Portal",
+      "group": "Portal Skin",
+      "bfv": 2400,
+      "fb": 2400,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Dog Blade",
+      "group": "Limited / Special",
+      "bfv": 2070,
+      "fb": 2160,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Red Lightning",
+      "group": "Lightning Skin",
+      "bfv": 2070,
+      "fb": 2160,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Fiend Yeti",
+      "group": "Limited / Yeti",
+      "bfv": 1300,
+      "fb": 1470,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Werewolf (Tiger)",
+      "group": "Limited / Tiger",
+      "bfv": 1300,
+      "fb": 1470,
+      "odds": "Limited",
+      "trend": "Declining"
+    },
+    {
+      "name": "Daydream Portal",
+      "group": "Christmas 2026",
+      "bfv": 1080,
+      "fb": 810,
+      "odds": "5.5% · Pity 75",
+      "trend": "Fluctuating"
+    },
+    {
+      "name": "Celestial Pain",
+      "group": "Pain Skin",
+      "bfv": 910,
+      "fb": 960,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Sadness Pain",
+      "group": "Pain Skin",
+      "bfv": 690,
+      "fb": 750,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Azura Bomb",
+      "group": "Bomb Skin",
+      "bfv": 490,
+      "fb": 510,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Green Lightning",
+      "group": "Lightning Skin",
+      "bfv": 460,
+      "fb": 530,
+      "odds": "Limited",
+      "trend": "Declining"
+    },
+    {
+      "name": "Nuclear Bomb",
+      "group": "Bomb Skin",
+      "bfv": 460,
+      "fb": 480,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Matrix Eagle",
+      "group": "Eagle Skin",
+      "bfv": 440,
+      "fb": 360,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Yellow Lightning",
+      "group": "Summer 2026",
+      "bfv": 430,
+      "fb": 530,
+      "odds": "13%",
+      "trend": "Declining"
+    },
+    {
+      "name": "Starlight Gravity",
+      "group": "Summer 2026",
+      "bfv": 420,
+      "fb": 450,
+      "odds": "5%",
+      "trend": "Declining"
+    },
+    {
+      "name": "Thermite Bomb",
+      "group": "Bomb Skin",
+      "bfv": 420,
+      "fb": 450,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Frustration Pain",
+      "group": "Pain Skin",
+      "bfv": 360,
+      "fb": 390,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Sundown Dark",
+      "group": "Christmas 2026",
+      "bfv": 280,
+      "fb": 240,
+      "odds": "15%",
+      "trend": "Declining"
+    },
+    {
+      "name": "Hellfire (Gas)",
+      "group": "Gas Skin",
+      "bfv": 210,
+      "fb": 210,
+      "odds": "Limited",
+      "trend": "Declining"
+    },
+    {
+      "name": "Moonstone Ice",
+      "group": "Christmas 2026",
+      "bfv": 210,
+      "fb": 210,
+      "odds": "22%",
+      "trend": "Fluctuating"
+    },
+    {
+      "name": "Rose Quartz Diamond",
+      "group": "Diamond Skin",
+      "bfv": 180,
+      "fb": 210,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Emerald Diamond",
+      "group": "Diamond Skin",
+      "bfv": 140,
+      "fb": 170,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Ruby Diamond",
+      "group": "Diamond Skin",
+      "bfv": 100,
+      "fb": 120,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Torment Pain",
+      "group": "Pain Skin",
+      "bfv": 90,
+      "fb": 80,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Requiem Eagle",
+      "group": "Christmas 2026",
+      "bfv": 70,
+      "fb": 70,
+      "odds": "23%",
+      "trend": "Declining"
+    },
+    {
+      "name": "Glacier Eagle",
+      "group": "Eagle Skin",
+      "bfv": 25,
+      "fb": 24.5,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Scarlet Ghost",
+      "group": "Summer 2026",
+      "bfv": 25,
+      "fb": 19,
+      "odds": "22%",
+      "trend": "Stable"
+    },
+    {
+      "name": "Bluesteel Rocket",
+      "group": "Christmas 2026",
+      "bfv": 20,
+      "fb": 20,
+      "odds": "32%",
+      "trend": "Stable"
+    },
+    {
+      "name": "Celebration Bomb",
+      "group": "Bomb Skin",
+      "bfv": 15,
+      "fb": 14.5,
+      "odds": "Limited",
+      "trend": "Stable"
+    },
+    {
+      "name": "Topaz Diamond",
+      "group": "Summer 2026",
+      "bfv": 15,
+      "fb": 10,
+      "odds": "25%",
+      "trend": "Stable"
+    },
+    {
+      "name": "Lime Blade",
+      "group": "Summer 2026",
+      "bfv": 10,
+      "fb": 10,
+      "odds": "33%",
+      "trend": "Stable"
+    }
+  ],
+  "gamepasses": [
+    {
+      "name": "Fruit Notifier",
+      "bfv": 2790,
+      "fb": 3240,
+      "robux": "2,700 R$",
+      "demand": 9,
+      "trend": "Stable"
+    },
+    {
+      "name": "Mythical Scrolls",
+      "bfv": 1200,
+      "fb": 1440,
+      "robux": "1,500 R$",
+      "demand": 4,
+      "trend": "Stable"
+    },
+    {
+      "name": "Dark Blade",
+      "bfv": 825,
+      "fb": 1200,
+      "robux": "1,200 R$",
+      "demand": 9,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Legendary Scrolls",
+      "bfv": 480,
+      "fb": 660,
+      "robux": "800 R$",
+      "demand": 3,
+      "trend": "Stable"
+    },
+    {
+      "name": "2x Money",
+      "bfv": 300,
+      "fb": 360,
+      "robux": "450 R$",
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "2x Mastery",
+      "bfv": 300,
+      "fb": 360,
+      "robux": "450 R$",
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "+1 Fruit Storage",
+      "bfv": 270,
+      "fb": 300,
+      "robux": "400 R$",
+      "demand": 10,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "2x Boss Drops",
+      "bfv": 180,
+      "fb": 270,
+      "robux": "350 R$",
+      "demand": 8,
+      "trend": "Overpaid"
+    },
+    {
+      "name": "Fast Boats",
+      "bfv": 180,
+      "fb": 270,
+      "robux": "350 R$",
+      "demand": 9,
+      "trend": "Overpaid"
+    }
+  ],
+  "changes": [
+    {
+      "name": "Venom (Physical)",
+      "d23": 240,
+      "d25": 220,
+      "d26": 140,
+      "color": "#a855f7",
+      "note": "Tăng mạnh trước U31 rồi giảm sau khi người chơi bán ra nhiều"
+    },
+    {
+      "name": "Hellfire (Gas)",
+      "d23": 340,
+      "d25": 210,
+      "d26": 210,
+      "color": "#06b6d4",
+      "note": "Giảm 38% do lượng cung vượt xa cầu"
+    },
+    {
+      "name": "Yellow Lightning",
+      "d23": 590,
+      "d25": 430,
+      "d26": 430,
+      "color": "#eab308",
+      "note": "Đã xuống dưới Kitsune, giao dịch thực tế ~405M"
+    },
+    {
+      "name": "Requiem Eagle",
+      "d23": 210,
+      "d25": 70,
+      "d26": 70,
+      "color": "#ef4444",
+      "note": "Rớt 67% vì mở bán lại trong hộp Giáng Sinh 2026"
+    },
+    {
+      "name": "Starlight Gravity",
+      "d23": 450,
+      "d25": 420,
+      "d26": 420,
+      "color": "#6366f1",
+      "note": "Điều chỉnh nhẹ -6.7%"
+    },
+    {
+      "name": "Green Lightning",
+      "d23": 490,
+      "d25": 460,
+      "d26": 460,
+      "color": "#22c55e",
+      "note": "Giảm nhẹ -6.1%"
+    },
+    {
+      "name": "Werewolf (Tiger)",
+      "d23": 1420,
+      "d25": 1300,
+      "d26": 1300,
+      "color": "#f97316",
+      "note": "Giảm 8.5% sau khi ra mắt Snow Leopard Tiger"
+    },
+    {
+      "name": "Kitsune (Physical)",
+      "d23": 510,
+      "d25": 510,
+      "d26": 510,
+      "color": "#ec4899",
+      "note": "Đi ngang ổn định tuyệt đối · Demand 10/10"
+    }
+  ]
+}
