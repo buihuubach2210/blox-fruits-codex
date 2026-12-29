@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Blox Fruits Values (bloxfruitsvalues.com · 954.6K thành viên) & FantasyBlox",
-    "updated": "26/12/2026",
+    "updated": "29/12/2026",
     "trades30d": "47,379 giao dịch hoàn tất / 30 ngày"
   },
   "fruits": [
@@ -28,7 +28,7 @@
     {
       "name": "Kitsune",
       "rarity": "Mythical",
-      "bfv": 510,
+      "bfv": 540.0,
       "fb": 540,
       "bfvPerm": 4770,
       "fbPerm": 5100,
@@ -38,7 +38,7 @@
     {
       "name": "Magnet",
       "rarity": "Mythical",
-      "bfv": 340,
+      "bfv": 360.0,
       "fb": 360,
       "bfvPerm": 4050,
       "fbPerm": 4500,
@@ -48,7 +48,7 @@
     {
       "name": "Venom",
       "rarity": "Mythical",
-      "bfv": 140,
+      "bfv": 120.0,
       "fb": 150,
       "bfvPerm": 4050,
       "fbPerm": 4500,
