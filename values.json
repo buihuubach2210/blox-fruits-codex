@@ -1,14 +1,14 @@
 {
   "meta": {
     "source": "Blox Fruits Values (bloxfruitsvalues.com · 954.6K thành viên) & FantasyBlox",
-    "updated": "29/12/2026",
+    "updated": "30/12/2026",
     "trades30d": "47,379 giao dịch hoàn tất / 30 ngày"
   },
   "fruits": [
     {
       "name": "West Dragon",
       "rarity": "Mythical",
-      "bfv": 3060,
+      "bfv": 3210.0,
       "fb": 3240,
       "bfvPerm": 6120,
       "fbPerm": 6480,
@@ -18,7 +18,7 @@
     {
       "name": "East Dragon",
       "rarity": "Mythical",
-      "bfv": 2550,
+      "bfv": 2700.0,
       "fb": 2730,
       "bfvPerm": 6120,
       "fbPerm": 6480,
@@ -28,7 +28,7 @@
     {
       "name": "Kitsune",
       "rarity": "Mythical",
-      "bfv": 540.0,
+      "bfv": 510.0,
       "fb": 540,
       "bfvPerm": 4770,
       "fbPerm": 5100,
@@ -38,7 +38,7 @@
     {
       "name": "Magnet",
       "rarity": "Mythical",
-      "bfv": 360.0,
+      "bfv": 340.0,
       "fb": 360,
       "bfvPerm": 4050,
       "fbPerm": 4500,
@@ -58,7 +58,7 @@
     {
       "name": "Control",
       "rarity": "Mythical",
-      "bfv": 90,
+      "bfv": 11.8,
       "fb": 90,
       "bfvPerm": 4770,
       "fbPerm": 5100,
@@ -88,7 +88,7 @@
     {
       "name": "Gas",
       "rarity": "Mythical",
-      "bfv": 60,
+      "bfv": 220.0,
       "fb": 60,
       "bfvPerm": 2490,
       "fbPerm": 2970,
@@ -98,7 +98,7 @@
     {
       "name": "Dough",
       "rarity": "Mythical",
-      "bfv": 30,
+      "bfv": 11.8,
       "fb": 30,
       "bfvPerm": 2370,
       "fbPerm": 2700,
@@ -128,7 +128,7 @@
     {
       "name": "Spirit",
       "rarity": "Mythical",
-      "bfv": 10,
+      "bfv": 1.2,
       "fb": 10,
       "bfvPerm": 2550,
       "fbPerm": 3060,
@@ -148,7 +148,7 @@
     {
       "name": "Buddha",
       "rarity": "Legendary",
-      "bfv": 10,
+      "bfv": 1.2,
       "fb": 10,
       "bfvPerm": 1470,
       "fbPerm": 1620,
@@ -158,7 +158,7 @@
     {
       "name": "Mammoth",
       "rarity": "Mythical",
-      "bfv": 10,
+      "bfv": 9.0,
       "fb": 9,
       "bfvPerm": 2280,
       "fbPerm": 2580,
@@ -168,7 +168,7 @@
     {
       "name": "Gravity",
       "rarity": "Mythical",
-      "bfv": 10,
+      "bfv": 9.0,
       "fb": 9,
       "bfvPerm": 2220,
       "fbPerm": 2520,
@@ -178,7 +178,7 @@
     {
       "name": "Pain",
       "rarity": "Legendary",
-      "bfv": 10,
+      "bfv": 9.0,
       "fb": 9,
       "bfvPerm": 2100,
       "fbPerm": 2400,
@@ -188,7 +188,7 @@
     {
       "name": "Shadow",
       "rarity": "Mythical",
-      "bfv": 6.5,
+      "bfv": 2.9,
       "fb": 5.5,
       "bfvPerm": 2400,
       "fbPerm": 2760,
@@ -198,7 +198,7 @@
     {
       "name": "Blizzard",
       "rarity": "Legendary",
-      "bfv": 5,
+      "bfv": 2.4,
       "fb": 4.5,
       "bfvPerm": 2160,
       "fbPerm": 2460,
@@ -208,7 +208,7 @@
     {
       "name": "Phoenix",
       "rarity": "Legendary",
-      "bfv": 2.75,
+      "bfv": 1.8,
       "fb": 2,
       "bfvPerm": 1890,
       "fbPerm": 2160,
@@ -218,7 +218,7 @@
     {
       "name": "Sound",
       "rarity": "Legendary",
-      "bfv": 2.5,
+      "bfv": 2.0,
       "fb": 2,
       "bfvPerm": 1770,
       "fbPerm": 1920,
@@ -228,7 +228,7 @@
     {
       "name": "Creation",
       "rarity": "Legendary",
-      "bfv": 2,
+      "bfv": 1.4,
       "fb": 1.5,
       "bfvPerm": 1530,
       "fbPerm": 1740,
@@ -248,7 +248,7 @@
     {
       "name": "Love",
       "rarity": "Legendary",
-      "bfv": 1.5,
+      "bfv": 1.0,
       "fb": 1,
       "bfvPerm": 1470,
       "fbPerm": 1660,
@@ -258,7 +258,7 @@
     {
       "name": "Magma",
       "rarity": "Rare",
-      "bfv": 1.15,
+      "bfv": 1.0,
       "fb": 1,
       "bfvPerm": 960,
       "fbPerm": 1320,
@@ -278,7 +278,7 @@
     {
       "name": "Diamond",
       "rarity": "Uncommon",
-      "bfv": 1,
+      "bfv": 0.8,
       "fb": 0.8,
       "bfvPerm": 660,
       "fbPerm": 920,
@@ -288,7 +288,7 @@
     {
       "name": "Light",
       "rarity": "Rare",
-      "bfv": 0.8,
+      "bfv": 0.9,
       "fb": 0.9,
       "bfvPerm": 780,
       "fbPerm": 1080,
@@ -298,7 +298,7 @@
     {
       "name": "Ghost",
       "rarity": "Rare",
-      "bfv": 0.8,
+      "bfv": 0.85,
       "fb": 0.85,
       "bfvPerm": 885,
       "fbPerm": 1230,
@@ -318,7 +318,7 @@
     {
       "name": "Rubber",
       "rarity": "Rare",
-      "bfv": 0.7,
+      "bfv": 0.78,
       "fb": 0.78,
       "bfvPerm": 825,
       "fbPerm": 1140,
@@ -338,7 +338,7 @@
     {
       "name": "Sand",
       "rarity": "Uncommon",
-      "bfv": 0.42,
+      "bfv": 0.5,
       "fb": 0.5,
       "bfvPerm": 510,
       "fbPerm": 690,
@@ -358,7 +358,7 @@
     {
       "name": "Flame",
       "rarity": "Uncommon",
-      "bfv": 0.25,
+      "bfv": 0.28,
       "fb": 0.28,
       "bfvPerm": 330,
       "fbPerm": 450,
