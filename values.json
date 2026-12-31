@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Blox Fruits Values (bloxfruitsvalues.com · 954.6K thành viên) & FantasyBlox",
-    "updated": "30/12/2026",
+    "updated": "31/12/2026",
     "trades30d": "47,379 giao dịch hoàn tất / 30 ngày"
   },
   "fruits": [
@@ -28,7 +28,7 @@
     {
       "name": "Kitsune",
       "rarity": "Mythical",
-      "bfv": 510.0,
+      "bfv": 540.0,
       "fb": 540,
       "bfvPerm": 4770,
       "fbPerm": 5100,
@@ -38,7 +38,7 @@
     {
       "name": "Magnet",
       "rarity": "Mythical",
-      "bfv": 340.0,
+      "bfv": 360.0,
       "fb": 360,
       "bfvPerm": 4050,
       "fbPerm": 4500,
@@ -58,7 +58,7 @@
     {
       "name": "Control",
       "rarity": "Mythical",
-      "bfv": 11.8,
+      "bfv": 90.0,
       "fb": 90,
       "bfvPerm": 4770,
       "fbPerm": 5100,
@@ -88,7 +88,7 @@
     {
       "name": "Gas",
       "rarity": "Mythical",
-      "bfv": 220.0,
+      "bfv": 60.0,
       "fb": 60,
       "bfvPerm": 2490,
       "fbPerm": 2970,
@@ -98,7 +98,7 @@
     {
       "name": "Dough",
       "rarity": "Mythical",
-      "bfv": 11.8,
+      "bfv": 30.0,
       "fb": 30,
       "bfvPerm": 2370,
       "fbPerm": 2700,
@@ -128,7 +128,7 @@
     {
       "name": "Spirit",
       "rarity": "Mythical",
-      "bfv": 1.2,
+      "bfv": 10.0,
       "fb": 10,
       "bfvPerm": 2550,
       "fbPerm": 3060,
@@ -148,7 +148,7 @@
     {
       "name": "Buddha",
       "rarity": "Legendary",
-      "bfv": 1.2,
+      "bfv": 10.0,
       "fb": 10,
       "bfvPerm": 1470,
       "fbPerm": 1620,
@@ -158,7 +158,7 @@
     {
       "name": "Mammoth",
       "rarity": "Mythical",
-      "bfv": 9.0,
+      "bfv": 10.0,
       "fb": 9,
       "bfvPerm": 2280,
       "fbPerm": 2580,
@@ -168,7 +168,7 @@
     {
       "name": "Gravity",
       "rarity": "Mythical",
-      "bfv": 9.0,
+      "bfv": 10.0,
       "fb": 9,
       "bfvPerm": 2220,
       "fbPerm": 2520,
@@ -178,7 +178,7 @@
     {
       "name": "Pain",
       "rarity": "Legendary",
-      "bfv": 9.0,
+      "bfv": 10.0,
       "fb": 9,
       "bfvPerm": 2100,
       "fbPerm": 2400,
@@ -188,7 +188,7 @@
     {
       "name": "Shadow",
       "rarity": "Mythical",
-      "bfv": 2.9,
+      "bfv": 6.5,
       "fb": 5.5,
       "bfvPerm": 2400,
       "fbPerm": 2760,
@@ -198,7 +198,7 @@
     {
       "name": "Blizzard",
       "rarity": "Legendary",
-      "bfv": 2.4,
+      "bfv": 5.0,
       "fb": 4.5,
       "bfvPerm": 2160,
       "fbPerm": 2460,
@@ -208,7 +208,7 @@
     {
       "name": "Phoenix",
       "rarity": "Legendary",
-      "bfv": 1.8,
+      "bfv": 2.75,
       "fb": 2,
       "bfvPerm": 1890,
       "fbPerm": 2160,
@@ -218,7 +218,7 @@
     {
       "name": "Sound",
       "rarity": "Legendary",
-      "bfv": 2.0,
+      "bfv": 2.5,
       "fb": 2,
       "bfvPerm": 1770,
       "fbPerm": 1920,
@@ -228,7 +228,7 @@
     {
       "name": "Creation",
       "rarity": "Legendary",
-      "bfv": 1.4,
+      "bfv": 2.0,
       "fb": 1.5,
       "bfvPerm": 1530,
       "fbPerm": 1740,
